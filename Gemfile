@@ -6,7 +6,7 @@ gem "rails", "~> 8.1.4"
 gem "propshaft"
 gem "pg"
 gem "rails-i18n"
-gem "valid_email2", "~> 7.1.0"
+gem "valid_email2", "~> 8.0.0"
 gem "phony"
 gem "auto_strip_attributes"
 gem "devise"
@@ -64,7 +64,7 @@ group :development, :test do
   gem "pry-byebug"
   gem "rails-controller-testing"
   gem "factory_bot_rails"
-  gem "i18n-tasks", "~> 1.0"
+  gem "i18n-tasks", "~> 1.2"
 end
 
 group :development do
