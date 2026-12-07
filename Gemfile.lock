@@ -98,7 +98,7 @@ GEM
     autoprefixer-rails (10.4.21.0)
       execjs (~> 2)
     aws-eventstream (1.4.1)
-    aws-partitions (1.1312.0)
+    aws-partitions (1.1313.0)
     aws-sdk-core (3.272.0)
       aws-eventstream (~> 1, >= 1.4.1)
       aws-partitions (~> 1, >= 1.992.0)
@@ -114,7 +114,7 @@ GEM
     aws-sdk-rds (1.323.0)
       aws-sdk-core (~> 3, >= 3.256.0)
       aws-sigv4 (~> 1.5)
-    aws-sdk-s3 (1.245.2)
+    aws-sdk-s3 (1.246.0)
       aws-sdk-core (~> 3, >= 3.269.0)
       aws-sdk-kms (~> 1)
       aws-sigv4 (~> 1.5)
@@ -343,7 +343,7 @@ GEM
     pg-aws_rds_iam (0.8.0)
       aws-sdk-rds (~> 1.0)
       pg (~> 1.3)
-    phony (3.0.8)
+    phony (3.0.9)
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
@@ -582,7 +582,7 @@ GEM
     unicode-emoji (4.3.0)
     uri (1.1.2)
     useragent (0.16.11)
-    valid_email2 (8.0.0)
+    valid_email2 (8.1.0)
       activemodel (>= 6.0)
       mail (~> 2.5)
     warden (1.2.9)
@@ -662,7 +662,7 @@ DEPENDENCIES
   turbo-rails
   twilio-ruby
   tzinfo-data
-  valid_email2 (~> 8.0.0)
+  valid_email2 (~> 8.1.0)
   web-console
 
 BUNDLED WITH
