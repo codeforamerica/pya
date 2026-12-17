@@ -45,3 +45,10 @@
 # Ignore Docker-related files
 /.dockerignore
 /Dockerfile*
+
+# Ignore tests, docs and scripts that the production image doesn't need.
+/spec
+/test
+/docs
+/script
+/README.md

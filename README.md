@@ -57,10 +57,24 @@ This project uses a GitHub Actions workflow to automatically deploy to the AWS s
 The workflow relies on the following secrets:
 
 - `AWS_ACCESS_KEY` / `AWS_SECRET_KEY`: Credentials for accessing AWS services (ECR, SSM)
+- `DOCKER_HUB_USERNAME` / `DOCKER_HUB_READONLY_TOKEN`: Docker Hub credentials the shared build workflow uses to pull Docker Hardened Images from `dhi.io`
 - `SLACK_WEBHOOK_URL`: Sends Slack notifications for test results
 - `STAGING_DEPLOY_PAT`: GitHub Personal Access Token used to trigger the downstream deployment workflow
 
   The staging PAT will need to be regenerated every 90 days and updated in Github and Lastpass
+---
+
+## Docker Hardened Images (DHI)
+
+The [`Dockerfile`](Dockerfile) builds on [Docker Hardened Images](https://docs.docker.com/dhi/),
+minimal and continuously patched base images, per the
+[Docker guide for Rails](https://docs.docker.com/guides/ruby/). See
+[ADR-001](docs/adr/adr-001_hardened-container-image.md).
+
+These are not public images. To build locally, run `docker login dhi.io` with
+(free) Docker Hub credentials first; otherwise the build fails at the first `FROM`.
+CfA staff: contact DevOps for credentials.
+
 ---
 
 ## Stylesheet Compilation
