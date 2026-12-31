@@ -6,13 +6,13 @@ gem "rails", "~> 8.1.4"
 gem "propshaft"
 gem "pg"
 gem "rails-i18n"
-gem "valid_email2", "~> 8.1.0"
+gem "valid_email2", "~> 8.1.1"
 gem "phony"
 gem "auto_strip_attributes"
 gem "devise"
 gem "mailgun-ruby"
 gem "aws-sdk-s3"
-gem "csv", "~> 3.3"
+gem "csv", "~> 3.4"
 gem "rack-session", ">= 2.1.2"
 gem "addressable", ">= 2.9.0"
 # Use the Puma web server [https://github.com/puma/puma]
@@ -64,7 +64,7 @@ group :development, :test do
   gem "pry-byebug"
   gem "rails-controller-testing"
   gem "factory_bot_rails"
-  gem "i18n-tasks", "~> 1.2"
+  gem "i18n-tasks", "~> 1.3"
 end
 
 group :development do
